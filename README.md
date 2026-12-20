@@ -77,7 +77,13 @@
 
 ## ✦ featured projects
 
-> 🚧 building something pretty — check back soon ✨
+🌐 **Portfolio Website:** [giesitap.github.io](https://giesitap.github.io/)
+
+| Project | Stack | Links |
+| :--- | :--- | :--- |
+| **bloom.** — minimal aesthetic task manager | HTML5 · CSS3 · Vanilla JS · `localStorage` | [Live Demo](https://giesitap.github.io/bloom/) · [Repo](https://github.com/giesitap/bloom) |
+| **ClientFlow** — freelance client, project & revenue tracker | Python · Flask · SQLite / PostgreSQL / MySQL | [Repo](https://github.com/giesitap/clientflow) |
+| **Cafetal Studio** — specialty coffee landing & storefront | HTML5 · CSS3 · Vanilla JS · Interactive Cart | [Live Demo](https://giesitap.github.io/cafetal-studio/) · [Repo](https://github.com/giesitap/cafetal-studio) |
 
 ---
 
@@ -85,6 +91,7 @@
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/portfolio-giesitap.github.io-f9c6d6?style=for-the-badge&logo=googlechrome&logoColor=8b2252)](https://giesitap.github.io/)
 [![Email](https://img.shields.io/badge/valenhernandezzzz%40gmail.com-f9c6d6?style=for-the-badge&logo=gmail&logoColor=8b2252)](mailto:valenhernandezzzz@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/valentina%20hernández-f0d0dc?style=for-the-badge&logo=linkedin&logoColor=8b2252)](https://www.linkedin.com/in/valentina-hern%C3%A1ndez-064a2134b/)
 
